@@ -277,7 +277,7 @@ Eroded blocks can be safely turned into their vanilla variants by running **/trm
 ## Contributors
 Thanks to everyone who's dedicated time to making this mod better, whether by using it, sharing it, commenting on it or taking part in the Discord community. And last but not least:
 
-- @DrDukeLear: Discord server manager
+- @DrNukeLear: Discord server manager
 - @kaiserproger: Forge 1.20.1 login-sync fix
 - @EldritchMoon: NeoForge 26.1.2 crash fix
 - @megatocha: localization
