@@ -282,6 +282,8 @@ Thanks to everyone who's dedicated time to making this mod better, whether by us
 - @EldritchMoon: NeoForge 26.1.2 crash fix
 - @megatocha: localization
 - @kaiguy71: 26.3 porting hints
+- @Vadyanik, @artegoser: early 26.2 Fabric port
+- @Renart-fox: early 26.2 NeoForge port
 - Via Romana (@RasaNovum): path-rule credit.
 
 ## Roadmap
