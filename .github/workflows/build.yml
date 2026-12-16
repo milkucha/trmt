@@ -12,6 +12,10 @@ jobs:
     steps:
       - name: checkout repository
         uses: actions/checkout@v4
+      - name: check that the licence files match the home branch
+        run: |
+          git fetch --depth=1 origin active/1.20.1-fabric 2>/dev/null || git fetch --depth=1 origin 1.20.1-fabric
+          git diff --exit-code FETCH_HEAD HEAD -- LICENSE CLA.md CONTRIBUTING.md
       - name: validate gradle wrapper
         uses: gradle/actions/wrapper-validation@v4
       - name: setup jdk
